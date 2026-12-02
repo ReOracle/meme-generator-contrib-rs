@@ -50,7 +50,7 @@ register_meme!(
     do_,
     min_images = 2,
     max_images = 2,
-    keywords = &["撅"],
+    keywords = &["撅", "艾草"],
     shortcuts = &[shortcut!("狠狠地撅", options = &[("fps", 50)])],
     date_created = local_date(2023, 3, 7),
     date_modified = local_date(2023, 3, 7),
